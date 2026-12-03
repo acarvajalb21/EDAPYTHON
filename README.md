@@ -4,13 +4,22 @@
 
 **Question:** among people who reported a health problem in the 30 days before the 2018 census, without hospitalization, who followed a formal route to care, and how well can that be classified from census data?
 
-**[Open the dashboard](https://dataviz-salud-atlantico-409319239507.us-east1.run.app/)** · **[Read the Jupyter Book](https://acarvajalb21.github.io/EDAPYTHON/)** · **[R version of the project](https://github.com/acarvajalb21/EDAR)**
+[![Open the dashboard](https://img.shields.io/badge/Open%20the%20dashboard-Dash-0b3a5c?style=for-the-badge&logo=plotly&logoColor=white)](https://dataviz-salud-atlantico-409319239507.us-east1.run.app/)
+[![Read the report](https://img.shields.io/badge/Read%20the%20report-Jupyter%20Book-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://acarvajalb21.github.io/EDAPYTHON/)
+[![R version](https://img.shields.io/badge/R%20version-EDAR-276DC3?style=for-the-badge&logo=r&logoColor=white)](https://github.com/acarvajalb21/EDAR)
+
+[![Dash dashboard home screen](assets/readme/dashboard.png)](https://dataviz-salud-atlantico-409319239507.us-east1.run.app/)
+
+<sub>The dashboard starts on demand and may take about 10 seconds to open. Its interface is in Spanish.</sub>
 
 ## Key results
 
 - **136,034 people** in the analytic cohort; **28,650 (21.06%)** fell outside the defined formal route. Of these, 1,907 went to their insurer (EPS) and were not treated; 26,743 reported another main action or none.
 - The selected gradient boosting model reached **average precision 0.375** on the internal test set, versus 0.211 for the prevalence baseline and 0.339 for version 1 of the model. ROC-AUC: 0.696.
 - Two household and census-section context variables account for the gain over version 1. They were adopted under a protocol written before checking validation results.
+
+<p align="center"><img src="dash_salud/informe/figures/comparacion_modelos.png" width="640" alt="Average precision of the four models on validation and test sets"></p>
+<p align="center"><sub>Average precision by model on the validation (blue) and test (gold) sets, compared with the prevalence baseline.</sub></p>
 
 ## Limits
 
